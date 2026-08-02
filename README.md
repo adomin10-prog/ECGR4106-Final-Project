@@ -1,12 +1,8 @@
 # ECGR 4106 Final Project
 
 ## Large-Scale Bird Species Classification with ResNet-50 and Swin Transformer
-
-https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/adomin10-prog/ECGR4106-Final-Project/blob/main/ECGR4106_Final_Project_LaSBiRD_ResNet_vs_Swin_ALL_v3%281%29.ipynb
-
-[View the executed notebook on GitHub](https://github.com/adomin10-prog/ECGR4106-Final-Project/blob/main/ECGR4106_Final_Project_LaSBiRD_ResNet_vs_Swin_ALL_v3%281%29.ipynb)
-
----
+# USE LINK BELOW TO OPEN NOTEBOOK IN COLAB
+https://colab.research.google.com/github/adomin10-prog/ECGR4106-Final-Project/blob/main/ECGR4106_Final_Project_LaSBiRD_ResNet_vs_Swin_ALL_v3.ipynb
 
 # Requirements
 
